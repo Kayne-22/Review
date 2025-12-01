@@ -1,0 +1,37 @@
+.first-row {
+    position: relative;
+    width: 100%;
+}
+
+.first-row img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.first-row h1 {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    background-color:#aa0aaa;
+    padding: 40px;
+    font-size: 5rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+    border-radius: 15px;
+}
+
+.second-row {
+    display: flex;
+    align-items: center; 
+    background-color:#89d6fb; 
+    gap: 20px;             
+}
+
+.second-row img {
+    width: 700px;  
+    height: auto;
+}
+
